@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Contiene el resumen de los datos, botón para volver al inicio y botón para salir -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvGracias"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¡Configuración lista!"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/tvNombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre: "
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvPresupuesto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Presupuesto mensual: "
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvModo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Modo de control: "
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvAlertas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Alertas: "
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnVolver"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Volver al inicio"/>
+
+        <Button
+            android:id="@+id/btnSalir3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Salir"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
